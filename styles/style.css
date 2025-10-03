@@ -1,0 +1,336 @@
+body{
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.header{
+    background-color: black;
+    border-bottom: 3px solid #32b9cd;
+}
+
+.navbar {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #e3b062;
+    width: 400px;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 15px;
+}
+
+.navbar a{
+    color: #e3b062;
+    text-decoration: none;
+}
+
+.agora a {
+    color: white;
+    font-weight: bold;
+}
+
+.titulo{
+    color: #32b9cd;
+}
+
+
+
+
+.banner {
+    background-image: url(../assets/imgs/bg-jelly-fish-para_outras_pags.png);
+    background-size: cover;
+    height: 400px;
+}
+
+.banner .container {
+    display: flex;
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner .container span{
+    font-weight: bold;
+}
+
+.banner .container p{
+    color: white;
+    width: 150px;
+    font-size: 25px;
+}
+
+.social {
+    height: 400px;
+    width: 100%;
+    background-color: azure;
+}
+
+.social .container {
+    display: flex;
+    justify-content: center;
+    align-self: center;
+    width: 100%;
+    height: 100%;
+}
+
+.boxes {
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 250px;
+    flex-direction: column;
+}
+
+.box img {
+    width: 50px;
+    height:50px;
+}
+
+.box h4 {
+    color: blueviolet;
+}
+
+.footer {
+    background-color: #32b9cd;
+
+}
+
+.footer .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    flex-direction: column;
+    padding: 10px 0;
+}
+
+
+
+
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url('../assets/imgs/bg-jelly-fish-para_outras_pags.png') no-repeat center center fixed;
+    background-size: cover;
+}
+
+
+.header {
+    background-color: black;
+    border-bottom: 2px solid #00c8d2;
+    color: white;
+    padding: 10px 0;
+}
+
+.header .container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.titulo {
+    color: #00c8d2;
+    font-size: 22px;
+}
+
+.navbar {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.navbar li a {
+    text-decoration: none;
+    color: white;
+}
+
+.navbar .agora a {
+    font-weight: bold;
+    color: #d3a26d;
+}
+
+
+.login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 75vh;
+}
+
+.card-login {
+    background: #eee;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    width: 300px;
+}
+
+.card-login h2 {
+    color: #e91e63;
+    margin-bottom: 20px;
+}
+
+.campo {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.campo span {
+    color: #e91e63;
+    font-size: 14px;
+}
+
+.campo input {
+    width: 100%;
+    padding: 8px;
+    border: 2px solid #00c8d2;
+    border-radius: 5px;
+}
+
+.botao {
+    width: 100%;
+    padding: 10px;
+    background: #ff0066;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+.footer {
+    background: #00c8d2;
+    text-align: center;
+    padding: 10px;
+    color: white;
+    font-size: 14px;
+}
+
+
+
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: url('../assets/imgs/bg-jelly-fish-para_outras_pags.png');
+  background-size: cover;
+}
+
+
+.header {
+  background-color: black;
+  border-bottom: 2px solid #00c8d2;
+  color: white;
+  padding: 10px 0;
+}
+
+.header .container {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.titulo {
+  color: #00c8d2;
+  font-size: 22px;
+}
+
+.navbar {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.navbar li a {
+  text-decoration: none;
+  color: white;
+}
+
+.navbar .agora a {
+  font-weight: bold;
+  color: #d3a26d;
+}
+
+
+.login {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 75vh;
+}
+
+.card {
+  background: #eee;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  width: 350px; 
+}
+
+.card-cadastro {
+  width: 450px; 
+}
+
+.card h2 {
+  color: #e91e63;
+  margin-bottom: 20px;
+}
+
+.campo {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.campo span {
+  color: #e91e63;
+  font-size: 14px;
+}
+
+.campo input {
+  width: 100%;
+  padding: 8px;
+  border: 2px solid #00c8d2;
+  border-radius: 5px;
+  outline: none;
+}
+
+.botao {
+  width: 100%;
+  padding: 10px;
+  background: #ff0066;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Footer */
+.footer {
+  background: #00c8d2;
+  text-align: center;
+  padding: 10px;
+  color: white;
+  font-size: 14px;
+}
